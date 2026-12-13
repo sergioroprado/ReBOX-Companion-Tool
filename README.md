@@ -1,3 +1,23 @@
-PowerShell script to download "files" compatible with the ReBLOX emulator for Ps Vita. 
-Reblox uses MAME ROMS, but the list of compatible games is not relatively small, and many games are still not compatible with ReBLOX. For those who already have the complete MAME ROMSET, this script is useless. However, if you only want to download the ROMS compatible with ReBOX, and don't want to waste time downloading and filtering the complete ROMSET (137gb of roms + 937gb of chds), this script helps A LOT. Features of this script:- Automatically search and download games by:Manufacturer (Capcom, Sega, etc...)Board Type (CPS2, NeoGeo, etc...)Category (Fighting, Racing and etc...)Complete list of games compatible with ReBOX, ignoring all incompatible ones.- Download Video Snaps from selected lists.
-How to use:Download the file Rebox-Companion-Tool.ps1 or Rebox-Companion-Tool-Eng.ps1Right click on the file and choose the option Run with PowerShellThe downloaded files will be in the same folder where you placed the script, within the rebox subdirectory. Compile the roms and video folders to the data/rebox directory on the Ps Vita.
+A PowerShell script for downloading "files" compatible with the ReBLOX emulator for the PS Vita. 
+
+ReBLOX uses MAME ROMs; however, the list of compatible games is somewhat limited, and many titles are not yet supported by ReBLOX. If you already possess the complete MAME ROMset, this script will be of no use to you. But if you only want to download the ROMs compatible with ReBLOX—and wish to avoid the time-consuming process of downloading and filtering the entire ROMset (137 GB of ROMs plus 937 GB of CHDs)—this script is incredibly helpful. 
+
+Features of this script include: 
+
+Automatically searching for and downloading games based on: 
+
+- Manufacturer (Capcom, Sega, etc.)
+
+- Board Type (CPS2, NeoGeo, etc.)
+
+- Category (Fighting, Racing, etc.)
+
+- Download the complete list of ReBLOX-compatible games while filtering out all incompatible ones
+
+Downloading "video snaps" (previews) for the selected games. 
+
+How to use: Download either `Rebox-Companion-Tool.ps1` or `Rebox-Companion-Tool-Eng.ps1`. 
+
+Right-click the file and select "Run with PowerShell." 
+
+The downloaded files will be saved in a `rebox` subdirectory within the same folder where you placed the script. Copy the `roms` and `video` folders to the `data/rebox` directory on your PS Vita.
