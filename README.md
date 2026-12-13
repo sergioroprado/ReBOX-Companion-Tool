@@ -1,4 +1,4 @@
-A PowerShell script for downloading "files" compatible with the ReBLOX emulator for the PS Vita. 
+A PowerShell script (Windows) for downloading "files" compatible with the ReBLOX emulator for the PS Vita. 
 
 ReBLOX uses MAME ROMs; however, the list of compatible games is somewhat limited, and many titles are not yet supported by ReBLOX. If you already possess the complete MAME ROMset, this script will be of no use to you. But if you only want to download the ROMs compatible with ReBLOX—and wish to avoid the time-consuming process of downloading and filtering the entire ROMset (137 GB of ROMs plus 937 GB of CHDs)—this script is incredibly helpful. 
 
