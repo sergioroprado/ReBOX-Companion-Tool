@@ -14,10 +14,17 @@ Automatically searching for and downloading games based on:
 
 - Download the complete list of ReBLOX-compatible games while filtering out all incompatible ones
 
-Downloading "video snaps" (previews) for the selected games. 
+- Downloading "video snaps" (previews) for the selected games. 
+
 
 How to use: Download either `Rebox-Companion-Tool.ps1` or `Rebox-Companion-Tool-Eng.ps1`. 
 
 Right-click the file and select "Run with PowerShell." 
 
-The downloaded files will be saved in a `rebox` subdirectory within the same folder where you placed the script. Copy the `roms` and `video` folders to the `data/rebox` directory on your PS Vita.
+The downloaded files will be saved in a `rebox` subdirectory within the same folder where you placed the script. 
+
+Copy the `roms` and `video` folders to the `data/rebox` directory on your PS Vita.
+
+
+KNOWN ISSUES:
+The script may fail to find some ROMs / CHDs / video snaps.
