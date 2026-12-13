@@ -17,6 +17,9 @@ Automatically searching for and downloading games based on:
 - Downloading "video snaps" (previews) for the selected games. 
 
 
+<img width="546" height="339" alt="image" src="https://github.com/user-attachments/assets/be23ebad-c16b-4d40-bcdc-fb6e69402c9f" />
+
+
 
 
 How it works:
