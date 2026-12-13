@@ -17,11 +17,15 @@ Automatically searching for and downloading games based on:
 - Downloading "video snaps" (previews) for the selected games. 
 
 
+
+
 How it works:
 
 The script reads the database of rebox.dat and rebox_romlist.json, and search/download from know places the roms, chds and video snaps it finds. Get both files from here: https://github.com/Reyanon/ReBOX/releases. It also use the catver.ini database to list the Categories list you can choose to download. Get this file here: https://www.progettosnaps.net/download/?tipo=catver&file=pS_CatVer_289.zip
 
 When a new ReBOX update expands the game compatibility, you need to get the new rebox.dat and rebox_romlist.json and run the script again to download the new games added to the compatility list.
+
+
 
 
 What you need:
